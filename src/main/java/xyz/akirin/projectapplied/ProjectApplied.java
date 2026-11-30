@@ -34,6 +34,14 @@ public class ProjectApplied {
 
     public static final String MODID = "projectapplied";
 
+    public static final CreativeTabs TAB = new CreativeTabs(MODID) {
+
+        @Override
+        public Item getTabIconItem() {
+            return emcCell;
+        }
+    };
+
     public static Item knowledgePaper;
     /** 1 crystal = 1 EMC. EMC cells expose their stored EMC to the ME network as these. */
     public static Item emcCrystal;
@@ -121,7 +129,7 @@ public class ProjectApplied {
     private static Item register(Item item, String name) {
         item.setUnlocalizedName(MODID + "." + name)
             .setTextureName(MODID + ":" + name)
-            .setCreativeTab(CreativeTabs.tabMisc);
+            .setCreativeTab(TAB);
         GameRegistry.registerItem(item, name);
         return item;
     }
@@ -129,7 +137,7 @@ public class ProjectApplied {
     private static Block register(Block block, String name, Class<? extends net.minecraft.tileentity.TileEntity> tile) {
         block.setBlockName(MODID + "." + name)
             .setBlockTextureName(MODID + ":" + name)
-            .setCreativeTab(CreativeTabs.tabMisc);
+            .setCreativeTab(TAB);
         GameRegistry.registerBlock(block, name);
         GameRegistry.registerTileEntity(tile, MODID + "." + name);
         return block;

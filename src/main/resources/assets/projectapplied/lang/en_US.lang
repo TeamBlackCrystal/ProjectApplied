@@ -10,3 +10,4 @@ tooltip.projectapplied.emc_cell=EMC: %s / %s
 chat.projectapplied.paper_bound=Knowledge Paper bound to %s
 chat.projectapplied.paper_inserted=Knowledge Paper inserted
 chat.projectapplied.paper_removed=Knowledge Paper removed
+itemGroup.projectapplied=ProjectApplied

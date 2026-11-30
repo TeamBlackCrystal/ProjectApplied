@@ -10,3 +10,4 @@ tooltip.projectapplied.emc_cell=EMC: %s / %s
 chat.projectapplied.paper_bound=知識の紙を %s に紐づけました
 chat.projectapplied.paper_inserted=知識の紙を入れました
 chat.projectapplied.paper_removed=知識の紙を取り出しました
+itemGroup.projectapplied=ProjectApplied
