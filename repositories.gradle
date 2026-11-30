@@ -1,0 +1,16 @@
+repositories {
+    // FMProjectE is published only as GitHub release assets.
+    ivy {
+        name = 'FMProjectE GitHub Releases'
+        url = 'https://github.com/sousuke0422/ProjectE/releases/download/'
+        patternLayout {
+            artifact '[revision]/[artifact]-[revision](-[classifier]).[ext]'
+        }
+        metadataSources {
+            artifact()
+        }
+        content {
+            includeModule 'xyz.akirin.fmpe', 'FMProjectE'
+        }
+    }
+}

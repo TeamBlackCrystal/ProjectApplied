@@ -1,0 +1,12 @@
+item.projectapplied.knowledge_paper.name=知識の紙
+item.projectapplied.emc_crystal.name=EMCクリスタル
+item.projectapplied.emc_cell.name=EMCストレージセル (%s)
+tile.projectapplied.transmutation_interface.name=錬成インターフェース
+tile.projectapplied.transmutation_assembler.name=錬成アセンブラー
+tile.projectapplied.emc_condenser.name=ME EMCコンデンサー
+tooltip.projectapplied.paper_unbound=右クリックで自分に紐づける
+tooltip.projectapplied.paper_bound=%s の知識
+tooltip.projectapplied.emc_cell=EMC: %s / %s
+chat.projectapplied.paper_bound=知識の紙を %s に紐づけました
+chat.projectapplied.paper_inserted=知識の紙を入れました
+chat.projectapplied.paper_removed=知識の紙を取り出しました

@@ -1,0 +1,12 @@
+item.projectapplied.knowledge_paper.name=Knowledge Paper
+item.projectapplied.emc_crystal.name=EMC Crystal
+item.projectapplied.emc_cell.name=EMC Storage Cell (%s)
+tile.projectapplied.transmutation_interface.name=Transmutation Interface
+tile.projectapplied.transmutation_assembler.name=Transmutation Assembler
+tile.projectapplied.emc_condenser.name=ME EMC Condenser
+tooltip.projectapplied.paper_unbound=Right-click to bind to yourself
+tooltip.projectapplied.paper_bound=Bound to %s
+tooltip.projectapplied.emc_cell=EMC: %s / %s
+chat.projectapplied.paper_bound=Knowledge Paper bound to %s
+chat.projectapplied.paper_inserted=Knowledge Paper inserted
+chat.projectapplied.paper_removed=Knowledge Paper removed

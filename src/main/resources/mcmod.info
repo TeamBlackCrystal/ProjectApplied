@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Bridges ProjectE transmutation knowledge with Applied Energistics 2 autocrafting, using EMC stored in ME cells.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "",
+		"updateUrl": "",
+		"authorList": ["yupix"],
+		"credits": "",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": ["appliedenergistics2", "ProjectE"],
+		"dependencies": ["appliedenergistics2", "ProjectE"],
+		"dependants": [],
+		"useDependencyInformation": true
+	}]
+}

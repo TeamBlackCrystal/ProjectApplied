@@ -1,0 +1,4 @@
+dependencies {
+    api('com.github.GTNewHorizons:Applied-Energistics-2-Unofficial:rv3-beta-1105-GTNH:dev')
+    api('xyz.akirin.fmpe:FMProjectE:2.3.1:dev')
+}
